@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Minecraft Tools Quiz</title>
+  <link rel="stylesheet" href="Project2G1.css" type="text/css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="assets/explanation2222.png">
+</head>
+
+<body>
+
+  <header class="homepage-header">
+    <nav class="homepage-navbar">
+           <div class="homepage-navbar-logo">
+             <img src="assets/logo.png" alt="Minecraft logo">
+           </div>
+           <div class="homepage-navbar-links">
+
+             <a href="Structures.html" target="_blank">Structure</a>
+             <a href="scarymodspage.html" target="_blank">Scary Mods</a>
+             <a href="minecraftAnimals.html" target="_blank">Animals</a>
+             <a href="toolpage.html" target="_blank">Tools</a>
+             <a href="index.html" target="_blank">Homepage</a>
+           </div>
+         </nav>
+   </header>
+
+   <div class="homepage-title" style="background-image: url('assets/Minecraft_Backround.jpg');">
+    <h1>START TO QUIZ NOW!!</h1>
+    
+  </div>
+  <!-- Structrue quiz -->
+  <div class="toolQuiz" id="StructrueQuiz">
+    <h1 class="quizName">Section 1. Quiz: STRUCTURES</h1>
+    </br>
+    <!-- Question 1: radio question -->
+    <h3>1. What Structure Spawns in the Nether?</h3>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions">
+        <input type="radio" id="fortress" name="netherStructure" value="fortress">
+        <label for="fortress">Fortress</label>
+      </div>
+      <div class="toolOptions">
+        <input type="radio" id="village" name="netherStructure" value="village">
+        <label for="village">Village</label>
+      </div>
+      <div class="toolOptions">
+        <input type="radio" id="monument" name="netherStructure" value="oceanMonument">
+        <label for="monument">Ocean Monument</label>
+      </div>
+      <div class="toolOptions">
+        <input type="radio" id="dTemple" name="netherStructure" value="desertTemple">
+        <label for="dTemple">Desert Temple</label>
+      </div>
+    </div>
+    <div name="firstBoolStructure">
+    </div>
+    <div class="s-Result" id="s-Result1"></div>
+    </br>
+    <!-- Question 2: Multiple choice -->
+    <h3>2. Which of These Are Types of Villages?</h3>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions">
+        <input type="checkbox" id="village1" name="village" value="plains">
+        <label for="village1">Plains Village</label>
+      </div>
+      <div class="toolOptions">
+        <input type="checkbox" id="village2" name="village" value="swamp">
+        <label for="village2">Swamp Village</label>
+      </div>
+      <div class="toolOptions">
+        <input type="checkbox" id="village3" name="village" value="desert">
+        <label for="village3">Desert Village</label>
+      </div>
+      <div class="toolOptions">
+        <input type="checkbox" id="village4" name="village" value="nether">
+        <label for="village4">Nether Village</label>
+      </div>
+    </div>
+    <div name="SecondStructureQ"></div>
+    <div class="s-Result" id="s-Result2"></div>
+    </br>
+    <!-- Question 3: Number input -->
+    <h3>3. How many different structures are there in the Nether?</h3>
+    <div class="toolChoose">
+      <div class="toolOptions">
+        <input type="number" id="quantity" required min="0" placeholder="Type Number Here">
+      </div>
+    </div>
+    <div name="sec4Q3">
+      <div class="s-Result" id="s-Result3"></div>
+    </div>
+
+    </br>
+    <!-- Question 4: Text input -->
+    <h3>4. What Structure do you need to find to go to the End?</h3>
+    <div class="toolChoose">
+      <div class="toolOptions">
+        <input type="text" id="end" placeholder="Type Structure Here">
+      </div>
+    </div>
+    <div name="Sec4Q4">
+      <div class="s-Result" id="s-Result4"></div>
+    </div>
+
+    <br>
+    <button class="submitB" onclick="strucutresAnswer()" style="font-size: 1.7vw; font-weight: 600;">Submit</button>
+    <div class="tool-Result" id="structure-Result"></div>
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Scary Mods Quiz -->
+  <div class="toolQuiz" id="SQQuiz">
+    <h1 class="quizName" style="margin-bottom: 20px;">Section 2. Quiz: SCARY MODS</h1>
+
+    <!-- select 1 -->
+
+    <p style="font-weight: bold;font-size: 1.5vw; margin: 30px 180px;">1. Which monster has the ability to “fake death and revive,” and can perform a ground slam attack?</p>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions"><label><input type="radio" name="q1" value="A"> A. SCP-008 Infected</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q1" value="B"> B. Mutant Zombie</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q1" value="C"> C. Infected Zombie</label></div>
+
+    </div>
+    <div class="tool-Result" id="result1"></div>
+
+    <!-- select 2 -->
+
+    <p style="font-weight: bold;font-size: 1.5vw; margin: 30px 180px;">2. Which type of monster spreads infection across the map and can mutate villagers and animals?</p>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions"><label><input type="radio" name="q2" value="A"> A. Corrupted Undead</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q2" value="B"> B. Eldritch Gods</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q2" value="C"> C. Parasitic Zombies</label></div>
+
+    </div>
+    <div class="tool-Result" id="result2"></div>
+
+    <!-- select 3 -->
+
+    <p style="font-weight: bold;font-size: 1.5vw; margin: 30px 180px;">3. Which kind of monster cannot usually be killed with normal weapons and requires items like “holy relics” or
+      “rune swords”?</p>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions"><label><input type="radio" name="q3" value="A"> A. Ghosts / Wraiths</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q3" value="B"> B. Flesh Beasts / Abominations</label>
+      </div>
+      <div class="toolOptions"><label><input type="radio" name="q3" value="C"> C. Insectoids / Creepy Crawlers</label>
+      </div>
+
+    </div>
+    <div class="tool-Result" id="result3"></div>
+    <!-- TF 1 -->
+
+    <p style="font-weight: bold;font-size: 1.5vw; margin: 30px 180px;">4. The SCP-008 infected monsters can be permanently killed using any regular weapon.（True / False）</p>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions"><label><input type="radio" name="q4" value="True"> True</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q4" value="False"> False</label></div>
+      
+    </div>
+    <div class="tool-Result" id="result4"></div>
+    <!-- TF 2 -->
+
+    <p style="font-weight: bold;font-size: 1.5vw; margin: 30px 180px;">5. Ghost-type monsters in Minecraft horror mods often appear in graveyards and can whisper, cry, and temporarily
+      take control of the player’s movement or view.（True / False）</p>
+    <div class="toolChoose" id="question">
+      <div class="toolOptions"><label><input type="radio" name="q5" value="True"> True</label></div>
+      <div class="toolOptions"><label><input type="radio" name="q5" value="False"> False</label></div>
+      
+    </div>
+    <div class="tool-Result" id="result5"></div>
+    <button class="submitB" id="submitBtn" style="font-size: 1.7vw; font-weight: 600; margin-top: 40px;">Submit</button>
+    
+    <p id="showSMscore" style="font-weight: bold; font-size: 1.8em; margin-top: 20px;"></p>
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Animal Quiz -->
+  <div class="toolQuiz" id="AQuiz">
+    <h1 class="quizName2">Section 3. Quiz: ANIMAL MOB</h1>
+
+
+    <form onsubmit="processLevel1(event)" style="margin-top: 40px;"> 
+
+      <!-- Checkboxes with .toolChoose layout -->
+
+      <label for="breeding" style="font-weight: bold;font-size: 1.5vw;"> 1.Select the animals below that can be bred using wheat: </label><br>
+      <section id="question" class="toolChoose">
+        <div class="toolOptions">
+          <input type="checkbox" name="breeding" id="sheep" value="Sheep">
+          <label for="sheep">sheep</label>
+        </div>
+
+        <div class="toolOptions">
+          <input type="checkbox" name="breeding" id="pig" value="Pig">
+          <label for="pig">pig</label>
+        </div>
+
+        <div class="toolOptions">
+          <input type="checkbox" name="breeding" id="cow" value="Cow">
+          <label for="cow">cow</label>
+        </div>
+
+        <div class="toolOptions">
+          <input type="checkbox" name="breeding" id="wolf" value="Wolf">
+          <label for="wolf">wolf</label>
+        </div>
+
+        <div class="toolOptions">
+          <input type="checkbox" name="breeding" id="chicken" value="Chick">
+          <label for="chicken">chicken</label>
+        </div>
+
+        <!-- <p id="breedingFeedback"></p> -->
+      </section>
+      <p id="breedingFeedback"></p>
+      <br>
+
+      <!-- Radio buttons styled -->
+      <div>
+        <label for="eggChance" style="font-weight: bold;font-size: 1.5vw;">2.What is the probability of hatching a chicken from an egg being thrown?</label><br>
+        <section id="question" class="toolChoose">
+          <div class="toolOptions">
+            <input type="radio" id="option1" name="eggChance" value="1/5">
+            <label for="option1">1/5</label>
+          </div>
+
+          <div class="toolOptions">
+            <input type="radio" id="option2" name="eggChance" value="1/6">
+            <label for="option2">1/6</label>
+          </div>
+
+          <div class="toolOptions">
+            <input type="radio" id="option3" name="eggChance" value="1/8">
+            <label for="option3">1/8</label>
+          </div>
+
+          <div class="toolOptions">
+            <input type="radio" id="option4" name="eggChance" value="1/10">
+            <label for="option4">1/10</label>
+          </div>
+
+          <!-- <p id="probabilityFeedback"></p> -->
+        </section>
+        <p id="probabilityFeedback"></p>
+        <br>
+
+        <!-- Text input styled -->
+
+        <label for="spawner" style="font-weight: bold;font-size: 1.5vw;">3.What animal does NOT naturally spawn in Minecraft?</label><br>
+        <section id="animalSpawing" class="toolChoose">
+          <div class="toolOptions">
+            <input type="text" id="spawner" size="10">
+          </div>
+        </section>
+        <p id="spawnFeedback"></p>
+        <br>
+
+        <!-- Another radio button section styled -->
+
+        <label for="catPatterns" style="font-weight: bold;font-size: 1.5vw;">4.How many different pattern options do Minecraft cats have?</label><br>
+        <section id="question" class="toolChoose">
+
+          <div class="toolOptions">
+            <input type="radio" id="six" name="catPatterns" value="6">
+            <label for="six">six options</label>
+          </div>
+
+          <div class="toolOptions">
+            <input type="radio" id="ten" name="catPatterns" value="10">
+            <label for="ten">ten options</label>
+          </div>
+
+          <div class="toolOptions">
+            <input type="radio" id="four" name="catPatterns" value="4">
+            <label for="four">4 options</label>
+          </div>
+
+          <div class="toolOptions">
+            <input type="radio" id="eleven" name="catPatterns" value="11">
+            <label for="eleven">11 options</label>
+          </div>
+
+         
+        </section> 
+        <p id="patternFeedback"></p>
+        <br>
+
+        <!-- Dropdown styled -->
+
+        <label for="meat" style="font-weight: bold;font-size: 1.5vw;">5.What animal meat is considered the best for hunger restoration?</label><br>
+        <section id="questionMeatValue" class="toolChoose">
+          <div class="toolOptions">
+            <select id="meat">
+              <option value="S">steak</option>
+              <option value="C">chicken</option>
+              <option value="P">pork</option>
+              <option value="M">mutton</option>
+            </select>
+          </div>
+          
+        </section> 
+        <p id="meatFeedback"></p>
+        <br>
+
+        <button class="submitB" onclick="processLevel1(event)" style="font-size: 1.7vw; font-weight: 600;">Submit</button>
+      </div>
+    </form>
+
+    <p id="animalScorePlace" style="font-size: 1.7vw; font-weight: 600;"></p>
+
+
+    <img id="goodjob"  style="display:none; width: 300px;">
+    <img id="badjob"  style="display:none; width: 300px;">
+
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Tool Quiz -->
+
+  <div class="toolQuiz" id="toolQuiz">
+    <h1 class="quizName">Section 4. Quiz: TOOLS</h1>
+
+    <!-- (1) Single choice question -->
+    </br>
+    <h2>(1) Which one is Axe?</h2>
+    <p>Click on the picture that you think is "Axe"</p>
+    <div class="toolChoose" id="question1">
+      <div class="toolOptions" data-answer="false">
+        <img src="assets/Lead_JE2_BE2.png" width="100"><br>A
+      </div>
+      <div class="toolOptions" data-answer="true">
+        <img src="assets/Wooden_Axe_JE2_BE2.png" width="100"><br>B
+      </div>
+      <div class="toolOptions" data-answer="false">
+        <img src="assets/Wooden_Hoe_JE3_BE3.png" width="100"><br>C
+      </div>
+    </div>
+    <div class="tool-Result" id="tool-Result1"></div>
+    </br>
+
+    <!-- (2) Single choice question-->
+    <h2>(2) What can Flint and Steel do?</h2>
+    <p>Select the correct answer.</p>
+    <div class="toolChoose" id="question2">
+      <div class="toolOptions" data-answer="false">
+        <p>A. Harvest wool from sheep</p>
+      </div>
+      <div class="toolOptions" data-answer="false">
+        <p>B. Tilling soil for farming</p>
+      </div>
+      <div class="toolOptions" data-answer="true">
+        <p>C. Igniting blocks and activating portals</p>
+      </div>
+    </div>
+    <div class="tool-Result" id="tool-Result2"></div>
+    </br>
+
+    <!-- (3) Fill in the blank question -->
+    <h2>(3) Fill in the blank:</h2>
+    <div class="toolOptions" style="width: 700px; margin: 0 auto;">
+      <p>The hoe is used for <input type="text" id="answerInput" placeholder="Just one word"> soil in Minecraft.</p>
+    </div>
+
+    <div class="tool-Result" id="tool-Result3"></div>
+    </br>
+
+    <!-- (4) Drag and drop question-->
+    <h2>(4) Drag the tool images to their correct functions:</h2>
+    <p>This question can only be connected once. Please choose carefully.</p>
+    <div class="toolMaching">
+      <div class="toolColumn1">
+        <h3>Tools list</h3>
+        <img src="assets/Wooden_Hoe_JE3_BE3.png" alt="Hoe" id="hoe" class="toolDraggable"
+          draggable="true" width="100"><br>
+        <img src="assets/Wooden_Shovel_JE2_BE2.png" alt="Shovel" id="shovel" class="toolDraggable"
+          draggable="true" width="100"><br>
+        <img src="assets/Wooden_Pickaxe_JE3_BE3.png" alt="Pickaxe" id="pickaxe" class="toolDraggable"
+          draggable="true" width="100">
+      </div>
+      <div class="toolColumn2">
+        <h3>Functions list</h3>
+        <div class="toolDropzone" data-tool="pickaxe">Mining hard blocks</div>
+        <div class="toolDropzone" data-tool="shovel">Digging soft blocks</div>
+        <div class="toolDropzone" data-tool="hoe">Tilling soil</div>
+      </div>
+    </div>
+
+    <button class="submitB" onclick="checkAllAnswers()" style="font-size: 1.7vw; font-weight: 600;">Submit</button>
+    <div class="tool-Result" id="final-Result"></div>
+
+
+    <script src="script.js"></script>
+  </div>
+
+
+
+  <footer class="homepage-footer">
+    &copy; 2025 Minecraft Quiz
+    <h4>Group A1 member: Yuqi Huang, Gen Li, Catrin Walker, Chinmay Singh</h4>
+  </footer>
+</body>
+
+</html>

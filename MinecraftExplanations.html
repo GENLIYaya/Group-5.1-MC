@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minecraft Code Explanation </title>
+  <link rel="stylesheet" type="text/css" href="Project2G1.css">
+  <link rel="icon" type="image/x-icon" href="assets/">
+  <link rel="icon" type="image/x-icon" href="assets/explanation2222.png">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <script src="script.js"></script>
+</head>
+
+
+<body class="homepage-body">
+  <header class="homepage-header">
+    <nav class="homepage-navbar">
+      <div class="homepage-navbar-logo">
+        <img src="assets/logo.png" alt="Minecraft logo">
+      </div>
+      <div class="homepage-navbar-links">
+        <a href="Structures.html" target="_blank">Structure</a>
+        <a href="scarymodspage.html" target="_blank">Scary Mods</a>
+        <a href="minecraftAnimals.html" target="_blank">Animals</a>
+        <a href="toolpage.html" target="_blank">Tools</a>
+        <a href="index.html" target="_blank">Homepage</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="homepage-title" style="background-image: url('assets/Minecraft_Backround.jpg');">
+    <h1>Explanations Page</h1>
+  </div>
+
+  <div class=explanations>
+
+  <div class="cardExplain"> 
+    <h3>HomePage</h3>
+    <ul>
+      <li><p>
+        All pages are structured with a navigation bar /nav/ at the top linking to all pages, this improves the ease of users to transition between them seamlessly. The links turn a dark green when hovered upon using “a:hover” to clearly visualise to the user where they are being directed.
+  This green is also identifiable as the minecraft colour-scheme, further linking the web page to the game. 
+  The nav bar runs across the top-middle of the pages using a “flex display” and “center alignment”, following traditional conventions that are familiar to the user. 
+      </p></li>
+
+      <li><p>This consistent styling is continued in the /footer/, where styling under the “homepage-footer” class ensures the same even distribution of information and a rich brown colouring resemblant of minecraft dirt. The relationship between the green /nav/ and brown /footer/ depict the illusion of a minecraft block. 
+      </p></li>
+
+      <li> <p>The homepage firstly greets the user's eye with a large scale /h1/  heading illustrating the intent of the web page to users. This is further supported by the minecraft themed graphic covering the width of the page as well as the block stylised font. 
+      </p></li>
+
+      <li><p>In addition to the nav bar, the navigation to the other explanation pages and quiz are more clearly visualised in the space of the homepage. Each card can be independently connected to the corresponding information interface as well as the test and explanation interfaces.
+      </p></li>
+
+      <li><p>Here the most complex subtopic of “structures” is placed in a /div/ of its own; “homepage-card-row” this allows it to sit at a larger scale above the other subtopics establishing a hierarchy of the page. 
+      </p></li>
+
+      <li> <p>The other three subtopics have the same parent /div/, the flex display here allows them to sit side-by-side, evenly weighted in visualising their equal value. 
+        Each of these divs contains an engaging image, drawing the users attention and the “homepage-caption” div that gives a brief preview of the section increasing the users understanding of the subtopics. </p></li>
+      <li>    
+        <p>In controlling the flow of the users viewing experience the “homepage-ready” class initiating the quiz as well as the smaller scaled explanation page are positioned below these. The smaller width of the explanations page communicates its lesser importance in contrast to the wide centred “start test” button. 
+        </p></li>
+      
+    </ul>
+    
+  
+  </div>
+
+  <div class="cardExplain">
+    <h3>Subtopic Information Pages</h3>
+    <ul>
+      <li> <p>
+        Each page begins with a large, scale, bold and legible title in the signature minecraft font above an image /img/ of the minecraft logo taking up the max-width for a visually impactful greeting.  
+      </p></li>
+
+      <li><p>Following a brief descriptor /p/ of the page topic, the general info is placed in a /div/ with the class of “Grid”, this grid is a parent to a series of “card” divs. The grid creates a modular template for the clear organisation of information. 
+      </p></li>
+
+      <li><p>A few animations have been added throughout the webpage to increase user engagement and the functionality of the site. This includes pop ups when hovering on images. The user triggers the default function “toggleInfo” that shows the user a card ‘Details’ elaborating on the image. This improves the aesthetics of the webpage as the user is initially greeted with more visually pleasing graphics opposed to large amounts of text. 
+      </p></li>
+
+      <li> <p>To achieve this desired effect, when the image is not hovered on; a styling in CSS “display: none” was used to ensure information will not appear until triggered. </p></li>
+      <li><p>We added this into the reference list. When we click button, the reference can show up. But i saw that can’t work in my html. GPT said:The overall structure of your HTML and JavaScript is fine, but the most likely reason why clicking the button doesn't respond is that when your JavaScript code is loaded in /script src="script.js"//script/, The RefButton element in HTML has not been rendered yet - that is to say, the script runs too early and the element cannot be found.</p></li>
+      <li>
+        <p>/&-times/  It is an HTML entity character used to display the multiplication sign (×) symbol. Just like the /span class="close" onclick="closeModal('card1')" we use in html/ &times; /span. When clicking on the pages of Yaya and Chinmay, a pop-up window appears and an × is displayed in the upper right corner. It is often used as a button to close dialog boxes and modal boxes.</p>
+      </li>
+      <li><p>In the end, we compressed all the photos to make them less than 100kb. During this process, some gif images may be unable to be compressed or have been compressed to the limit. We finally decided to replace these GIFs.</p></li>
+    </ul>
+
+    
+    
+   
+  </div>
+
+  <div class="cardExplain">
+    <h3>Quiz Page</h3>
+    <ul>
+      <li><p>
+        To make the quiz more approachable for users it has been divided into subtopics users can individually learn about on their independent information pages. Each subtopic has been divided into a /form/ that triggers a function assigned to that level, allowing the website to return the questions in that form at once using the function “onsubmit”. The chosen structure of the quiz enables the user to gain feedback on each level as they progress, opposed to an overwhelming amount of feedback upon completion. 
+        A variety of input types are used to diversify the quiz and make it more engaging for users.          
+      </p></li>
+
+      <li><p>In improving the effectiveness of the quiz, if a user fails to enter a response the website will trigger an alert through an /if/ loop that will remind them to attempt a response. 
+      </p></li>
+
+      <li> <p>Using CSS the clarity of the quiz process is improved. The animation of “transition: transform” will grow the selected answer in size indicating visually to the user their chosen option. The “selected” answer will change in border-color, outline-color and add shadow to highlight to the user clearly what option they have chosen. These changes are triggered by Java Script using “remove” or “add” referencing a class titled “selected” leading to the change in visuals, this also allows the user to easily change their answer improving the usability of the quiz. 
+      </p></li>
+      <li> <p>Upon submission helpful feedback will appear underneath the questions allowing the user to improve on their knowledge. 
+      </p></li>
+      <li>    <p>A grab cursor is included within CSS to further indicate and assist users in navigating the website.</p>
+      </li>
+      <li><p>We have implemented multiple answering modes on the quiz page, including single-choice questions, multiple-choice questions, short-answer questions, true or false questions, and drag-and-drop questions. Provide users with more ways to explore and more fun. Attract users to carry out a series of interactive behaviors within the web page. Meanwhile, during the answering process, we achieved the change of the color border of the selected answer after the user selects it through the change of css color. This can provide users with more timely feedback and allow people to clearly see the answers they have chosen, offering immediate visual feedback. For example, zone.style.borderColor = '#62FF1E'; // Visual feedback.</p></li>
+      <li><p>Meanwhile, allowing answers to be changed is more humanized. Drag-and-drop questions enhance the user experience and are also interesting. For example, we used a series of js codes. At the beginning of the drag, the id of the dragged element is stored in /dataTransfer/ for subsequent identification.</p></li>
+      <li><p>For multiple-choice questions, we used the /if/ statement and for loop, etc., to have the answers uniformly checked in a loop across different questions. We have established four areas, and the questions in each area are based on the differences in information. Users in each area can submit their answers separately. After submission, if all are correct, they will be highlighted in green. Otherwise, turn it red to enhance user recognition. Provide immediate and visual overall performance feedback. And when the final answer is completed, the final score will be calculated in each area. We have made comments beside each piece of js code, which contain explanations of the functions of each part.</p></li>
+      
+    </ul>
+
+    
+   
+   
+
+  </div>
+ </div>
+
+
+<div class="cardExplain" id="referenceSection">
+  <h3 style="display: flex; justify-content: space-between; align-items: center;">
+    Reference List
+    <button id="RefButton" style="font-size: 14px; padding: 6px 12px; border-radius: 6px; background-color: #6b8e23; color: white; border: none; cursor: pointer;">
+      Show References
+    </button>
+  </h3>
+  <div id="referenceContent" style="display: none; margin-top: 1rem;">
+    <ul style="padding-left: 1.5rem; list-style-type: disc;">
+      <li><a href="https://wallpapercave.com/minecraft-dirt-wallpapers">Background</a></li>
+      <li><a href="https://www.rockpapershotgun.com/minecraft-village-how-to-find-a-village">Structure Images</a></li>
+      <li><a href="https://wiki.sportskeeda.com/minecraft/ruined-portal">Ruined Portal</a></li>
+      <li><a href="https://modrinth.com/resourcepack/blinking-ender-eyes">Blinking Ender Eyes</a></li>
+      <li><a href="https://beebom.com/how-find-raid-ocean-monument-minecraft/">Ocean Monument</a></li>
+      <li><a href="https://x.com/yungnickyoung/status/1605370501987287042">Tweet Reference</a></li>
+      <li><a href="https://www.pcgamer.com/minecraft-bastion-remnants/">Bastion Remnants</a></li>
+      <li><a href="https://www.getdroidtips.com/ruined-portals-minecrafts-nether/">Ruined Portals Guide</a></li>
+      <li><a href="https://www.digminecraft.com/getting_started/nether_fossil.php">Nether Fossil</a></li>
+      <li><a href="https://minecraft.fandom.com/wiki/Exit_portal">Exit Portal</a></li>
+      <li><a href="https://gumbyblockhead.com/tag/end-city/">End City</a></li>
+      <li><a href="https://minecraft-archive.fandom.com/wiki/End_Ship">End Ship</a></li>
+      <li><a href="https://minecraft.fandom.com/wiki/Animal">Animal Images</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=pe.mc.moderntoolsmod">Tools Homepage</a></li>
+      <li><a href="https://everbloomgames.com/minecraft-maps/animals-addon/">Animals Add-on</a></li>
+      <li><a href="https://www.youtube.com/watch?app=desktop&v=395bNfZrsKo&pp=ygUPI21jcGVob3Jyb3Jtb2Rz">Scary Mods Video</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Minecraft">Wikipedia: Minecraft</a></li>
+      <li><a href="https://minecraft-archive.fandom.com/wiki/Zombie">Zombie Reference</a></li>
+    </ul>
+  </div>
+</div>
+
+
+
+  <footer class="homepage-footer">
+    &copy; 2025 Minecraft Explanation For Codes
+    <h4>Group A1 member: Yuqi Huang, Gen Li, Catrin Walker, Chinmay Singh</h4>
+  </footer>
+
+
+
+
+</body>
+</html>

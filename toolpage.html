@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Minecraft Tools</title>
+  <link rel="stylesheet" href="Project2G1.css" type="text/css">
+  <link rel="icon" type="image/x-icon" href="assets/explanation2222.png">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+
+</head>
+
+<body class="tools-body">
+  <header class="homepage-header">
+    <nav class="homepage-navbar">
+      <div class="homepage-navbar-logo">
+        <img src="assets/logo.png" alt="Minecraft logo">
+      </div>
+      <div class="homepage-navbar-links">
+        <a href="Structures.html" target="_blank">Structure</a>
+        <a href="scarymodspage.html" target="_blank">Scary Mods</a>
+        <a href="minecraftAnimals.html" target="_blank">Animals</a>
+        <a href="quiz.html" target="_blank">Quiz</a>
+        <a href="index.html" target="_blank">Homepage</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="homepage-title" style="background-image: url('assets/Minecraft_Backround.jpg');">
+    <h1>Minecraft Tools Overview</h1>
+  </div>
+
+  <div class="homepage-content">
+    <p class="tool-sentence1">In Minecraft, tools are essential items that players use to perform various tasks more
+      efficiently, such as mining, chopping, and farming.
+    </p>
+
+    <p class="tool-sentence2">Please click on any tool card to view their function descriptions!</p>
+
+    <div class="tools-grid">
+      <!-- I wanna make some interactions with those images with informatioins in detail. -->
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Wooden_Pickaxe_JE3_BE3.png" alt="Pickaxe">
+          <figcaption><h3>Pickaxe</h3></figcaption>
+        </figure>
+        
+        
+        <div class="TDetails">
+          <p>Mining hard blocks like stone and ores</p>
+          <p>Essential for collecting minerals; higher-tier pickaxes mine faster and can mine tougher materials.</p>
+        </div>
+      </div>
+
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Wooden_Shovel_JE2_BE2.png" alt="Shovel">
+          <figcaption>  <h3>Shovel</h3></figcaption>
+        </figure>
+        
+      
+        <div class="TDetails">
+          <p>Digging soft blocks like dirt, sand, and gravel</p>
+          <p>Can also create paths from grass blocks and extinguish campfires.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Wooden_Axe_JE2_BE2.png" alt="Axe">
+          <figcaption> <h3>Axe</h3></figcaption>
+        </figure>
+
+       
+        <div class="TDetails">
+          <p>Chopping wood and wooden items</p>
+          <p>Also effective as a melee weapon; can strip logs and carve pumpkins.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Wooden_Hoe_JE3_BE3.png" alt="Hoe">
+          <figcaption> <h3>Hoe</h3></figcaption>
+        </figure>
+
+
+        <div class="TDetails">
+          <p>Tilling soil for farming</p>
+          <p>Used to prepare farmland for planting crops.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Shears_JE2_BE2.png" alt="Shears">
+          <figcaption><h3>Shears</h3></figcaption>
+        </figure>
+
+        
+        <div class="TDetails">
+          <p>Harvesting wool, leaves, and other delicate items</p>
+          <p>Can collect items without destroying the source block.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Fishing_Rod_JE2_BE2.png" alt="Fishing Rod">
+          <figcaption><h3>Fishing Rod</h3></figcaption>
+        </figure>
+        
+        
+        <div class="TDetails">
+          <p>Catching fish and other items from water</p>
+          <p>Can also be used to pull entities or items towards the player.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Flint_and_Steel_JE4_BE2.png" alt="Flint and Steel">
+          <figcaption> <h3>Flint and Steel</h3></figcaption>
+        </figure>
+        
+
+        <div class="TDetails">
+          <p>Igniting blocks and activating portals</p>
+          <p>Used to light fires and activate Nether portals.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Bowl_JE2_BE2.png" alt="Bowl">
+          <figcaption><h3>Bowl</h3></figcaption>
+        </figure>
+        
+        
+        <div class="TDetails">
+          <p>Pointing to the world spawn point</p>
+          <p>Helps with navigation; does not work in the Nether or End dimensions.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Lead_JE2_BE2.png" alt="Lead">
+          <figcaption> <h3>Lead</h3></figcaption>
+        </figure>
+
+
+        <div class="TDetails">
+          <p>Displaying the current in-game time</p>
+          <p>Useful for tracking day-night cycles, especially underground.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Bucket_JE2_BE2.png" alt="Bucket">
+          <figcaption> <h3>Bucket</h3></figcaption>
+        </figure>
+       
+
+        <div class="TDetails">
+          <p>Carrying liquids like water, lava, and milk</p>
+          <p>Essential for various tasks, including farming and crafting.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Map_Zoom_4.png" alt="Map">
+          <figcaption> <h3>Map</h3></figcaption>
+        </figure>
+
+       
+        <div class="TDetails">
+          <p>Leashing and leading passive mobs</p>
+          <p>Useful for moving animals and certain mobs.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Anvil_(N)_JE3.png" alt="Anvil">
+          <figcaption><h3>Anvil</h3></figcaption>
+        </figure>
+
+
+        <div class="TDetails">
+          <p>Recording explored terrain</p>
+          <p>Helps with navigation and marking locations.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Compass_JE3_BE3.gif" alt="Compass">
+          <figcaption><h3>Compass</h3></figcaption>
+        </figure>
+        
+        
+        <div class="TDetails">
+          <p>Repairing and enchanting items</p>
+          <p>Allows combining enchantments and renaming items.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/Clock_JE3_BE3.gif" alt="Clock">
+          <figcaption> <h3>Clock</h3></figcaption>
+        </figure>
+       
+        <div class="TDetails">
+          <p>Crafting and holding stews</p>
+          <p>Used in food preparation; reusable after consumption.</p>
+        </div>
+      </div>
+
+      <div class="tool-card" onclick="toggleInfo(this)">
+        <figure>
+          <img src="assets/boat.webp" alt="Boat">
+          <figcaption><h3>Boat</h3></figcaption>
+        </figure>
+        
+        
+        <div class="TDetails">
+          <p>A water transportation</p>
+          <p>A drivable vehicle entity used primarily for fast transport of mobs over water.</p>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <div class="part2">
+      <div class="Tsentence3">
+        <p class="tool-sentence3">How to obtain tools? There are three different ways!</p>
+      </div>
+      <div class="tools-how">
+        <div class="tool-card2">
+          <h3>Crafting</h3>
+          <p> Most tools can be crafted using sticks and the appropriate material (e.g., wood planks, cobblestone).</p>
+        </div>
+        <div class="tool-card2">
+          <h3>Looting</h3>
+          <p>Some tools can be obtained by defeating mobs or finding them in chests within generated structures.</p>
+        </div>
+        <div class="tool-card2">
+          <h3>Upgrading</h3>
+          <p>Diamond tools can be upgraded to Netherite tools using a smithing table and a Netherite ingot.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="homepage-footer">
+    &copy; 2025 Minecraft Tools
+    <h4>Yuqi Huang 1655474</h4>
+  </footer>
+</body>
+
+</html>
